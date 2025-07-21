@@ -1,0 +1,192 @@
+/* ==== GLOBAL ==== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==== ROOT ==== */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* ==== LOGOS ==== */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ==== HEADER ==== */
+header {
+  width: 100%;
+  padding: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #007acc;
+}
+
+/* ==== FORM ==== */
+form {
+  background-color: #fff;
+  max-width: 400px;
+  width: 100%;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 15px;
+  background-color: #007acc;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #005f99;
+  transform: scale(1.05);
+}
+
+/* ==== QUESTIONS ==== */
+h2 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.5rem;
+}
+
+p {
+  text-align: center;
+  margin: 15px 0;
+}
+
+button {
+  background-color: #e0e0e0;
+  color: black;
+  padding: 15px 25px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #c4c4c4;
+  transform: scale(1.03);
+}
+
+/* ==== RESULTS ==== */
+.artwork {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.artwork img {
+  max-width: 300px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  margin: 0 auto;
+  display: block;
+}
+
+.artwork p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+/* ==== MEDIA QUERIES ==== */
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+
+  form input,
+  form button {
+    width: 100%;
+  }
+
+  .logo {
+    height: 4em;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
