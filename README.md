@@ -1,12 +1,30 @@
-# React + Vite
+# Test de personalidad
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web en React que hace un test corto y te asigna uno de los cuatro elementos: fuego, agua, tierra o aire.
 
-Currently, two official plugins are available:
+## Qué hace
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Pide tu nombre y lanza cuatro preguntas de opción múltiple.
+- Calcula el elemento que más se repite en tus respuestas.
+- Muestra el resultado junto a una obra de arte relacionada con ese elemento, obtenida de la API pública del Metropolitan Museum of Art.
 
-## Expanding the ESLint configuration
+## Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19, React Router y Vite. El nombre del usuario se comparte entre pantallas con Context.
+
+## Cómo ejecutarlo
+
+Necesitas Node.js instalado.
+
+```bash
+git clone https://github.com/TitogeremitoDev/Test-Personality.git
+cd Test-Personality
+npm install
+npm run dev
+```
+
+Vite muestra en la terminal la dirección local donde se abre la aplicación.
+
+---
+
+Hecho por Germán Martínez Calvente · [ger3dman.com](https://ger3dman.com)
